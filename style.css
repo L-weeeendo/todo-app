@@ -46,7 +46,7 @@ body {
 }
 .title {
     width: 10%;
-    font-size: clamp(1px, 2cpw, 30px);
+    font-size: 2cqmin;
     font-weight: 600;
 }
 .in {
@@ -72,7 +72,7 @@ body {
     cursor: pointer;
     transition: transform 0.5s,
     box-shadow 0.5s;
-    font-size: clamp(1px, 2cqw, 20px);
+    font-size: 2cqmin;
 }
 .btn:hover {
     transform: translateX(2px);
@@ -91,13 +91,13 @@ body {
 }
 .todo {
     width: 95%;
-    height: 50px;
-    border-radius: 25px;
+    height: 10cqmin;
+    border-radius: 5cqmin;
     background: #f9f7ee;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 25px;
+    padding: 5cqmin;
     box-sizing: border-box;
     margin-bottom: 10px;
 }
@@ -107,6 +107,7 @@ body {
 .del {
     color: red;
     text-shadow: 0px 0px 1px #0008;
+    font-size: 2cqmin;
 }
 .isCom {
     margin-right: 10px;
@@ -153,4 +154,11 @@ body {
     border-radius: 15px;
     padding: 15px;
     box-sizing: border-box;
+}
+.sc {
+    font-size: 2cqmin;
+}
+.name {
+    font-size: 2cqmin;
+    line-height: 10cqmin;
 }
