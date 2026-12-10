@@ -1,13 +1,33 @@
 <!DOCTYPE html>
-<html lang="">
-  <head>
+<html lang="zh">
+<head>
     <meta charset="UTF-8">
-    <link rel="icon" href="/favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vite App</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+    <title>todo-app</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="all">
+        <div class="top bd">
+            <div class="title">Todo-app</div>
+            <div class="settings" onclick="ocsetBD()"></div>
+            <div class="in">
+                <input type="text" class="called i">
+                <div class="btn i" onclick="add()">添加</div>
+            </div>
+        </div>
+        <div class="under bd"></div>
+    </div>
+    <div class="settingBd">
+        <div class="choose" id="localsave">
+            <input type="checkbox" class="sb localsave" onchange="stgC()">
+            <div class="sc">允许该网站本地保存数据</div>
+        </div>
+        <div class="choose" id="autochange">
+            <input type="checkbox" class="sb autochange" onchange="stgC()">
+            <div class="sc">每天自动取消勾选所有todo</div>
+        </div>
+    </div>
+</body>
+<script src="./scripts.js"></script>
 </html>
