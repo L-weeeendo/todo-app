@@ -46,6 +46,8 @@ body {
     overflow-y: auto;
     overflow-x: hidden;
 }
+.under::-webkit-scrollbar { width: 6px; }
+.under::-webkit-scrollbar-thumb { background: #eee095; border-radius: 3px; }
 .title {
     width: 10%;
     font-size: 2cqmin;
