@@ -82,8 +82,10 @@ function show(){
         <input type="checkbox" class="isCom" ${i[1] ? "checked" : ""} onchange="change(this)">
         <div class="${i[1] ? "name Y" : "name"}" >${i[0]}</div>
     </div>
-    <div class="lastD">${i[3]}</div>
-    <div class="del" onclick="del(this)">del</div>
+    <div class="linr">
+        <div class="lastD">${i[3]}</div>
+        <div class="del" onclick="del(this)">del</div>
+    </div>
 </div>
 `).join('')
 }

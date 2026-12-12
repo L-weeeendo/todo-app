@@ -43,6 +43,8 @@ body {
     margin-top: 3%;
     padding: 10px;
     box-sizing: border-box;
+    overflow-y: auto;
+    overflow-x: hidden;
 }
 .title {
     width: 10%;
@@ -63,7 +65,7 @@ body {
 .btn {
     position: relative;
     display: flex;
-    background: #eee095;
+    background: #f3eab8;
     width: 10%;
     align-items: center;
     justify-content: center;
@@ -91,15 +93,16 @@ body {
 }
 .todo {
     width: 95%;
-    height: 10cqmin;
-    border-radius: 5cqmin;
+    height: 40px;
+    border-radius: 20px;
     background: #f9f7ee;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 5cqmin;
+    padding: 20px;
     box-sizing: border-box;
     margin-bottom: 10px;
+    border: #f3eab8 solid 3px;
 }
 .linr {
     display: flex;
@@ -120,6 +123,7 @@ body {
 .lastD {
     color: #0004;
     font-size: clamp(1px, 2cqw, 20px);
+    margin-right: 5px;
 }
 .settings {
     display: flex;
